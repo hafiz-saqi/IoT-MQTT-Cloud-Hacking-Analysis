@@ -75,3 +75,55 @@ The following MQTT message types were identified in the Wireshark captures:
 
 ## 🔎 Task T2: Nmap Scan on MQTT Broker
 - Nmap command used:
+
+- Wireshark captured scan-related traffic
+- Open and unsecured MQTT port detected
+- Indicators of potential attack activity observed
+
+---
+
+## ☁ Task A3: Cloud Footprinting (AWS)
+- Whois and SSL certificate analysis performed
+- AWS infrastructure details identified
+- SSL configuration analyzed for weaknesses
+
+### Security Insights
+- Helps narrow attack surface
+- Identifies exposed services
+- Highlights importance of SSL/TLS security
+
+---
+
+## 📁 Repository Structure
+IoT-MQTT-Cloud-Hacking-Analysis/
+│
+├── README.md
+├── report/
+│ └── Week10_IoT_MQTT_Cloud_Report.pdf
+├── pcaps/
+│ └── mqtt_capture.pcapng
+├── screenshots/
+│ └── wireshark_analysis/
+└── references/
+
+
+---
+
+## 📘 Evidence of Learning
+- Strong understanding of MQTT publish–subscribe model
+- Practical experience with Wireshark traffic filtering
+- Improved skills in Nmap scanning and interpretation
+- Enhanced awareness of IoT and cloud security risks
+- Importance of documentation and forensic evidence
+
+---
+
+## 🧠 Reflection (Task C1)
+This project provided hands-on exposure to IoT and cloud security challenges.  
+It strengthened my understanding of MQTT protocol behavior, traffic analysis, and vulnerability identification, preparing me for real-world cybersecurity roles involving IoT and cloud environments.
+
+---
+
+## ⚠ Disclaimer
+This project is created **strictly for educational and academic purposes**.  
+All systems, configurations, and scenarios are used in a controlled lab environment.
